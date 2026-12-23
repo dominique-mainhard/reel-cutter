@@ -1,0 +1,21 @@
+local.md
+settings.local.json
+examples/
+__pycache__/
+*.pyc
+.DS_Store
+template/node_modules/
+template/out/
+template/public/media
+# archivos de trabajo y datos personales
+.env
+spec*.json
+takes.json
+words.json
+*.srt
+*.wav
+*.mov
+*.MOV
+*.mp4
+*.MP4
+template/src/data/*.json

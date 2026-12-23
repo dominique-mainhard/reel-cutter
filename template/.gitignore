@@ -1,0 +1,5 @@
+node_modules/
+out/
+public/media
+.DS_Store
+src/data/*.json

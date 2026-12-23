@@ -1,0 +1,6 @@
+{
+ "_note": "Copiar como settings.local.json (no se comparte). lang = idioma hablado (es, en, pt...). fixes = palabras que Whisper escucha mal siempre [[\"lo que escuchó\", \"lo que dijo\"]]. properNouns = nombres que llevan mayúscula y no se separan.",
+ "lang": "es",
+ "fixes": [],
+ "properNouns": []
+}
